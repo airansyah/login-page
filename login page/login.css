@@ -1,0 +1,103 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap'); */
+body {
+  font-family: "IBM Plex Mono", "Montserrat", sans-serif;
+  /* background-color: rgb(247, 147, 26); */
+   background: linear-gradient(135deg, #f7931a, #ffb347);
+   
+}
+
+.box-area{
+  width: 950px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+#btc{
+  padding-bottom: 2rem;
+}
+
+.right-box{
+  background-color: white;
+  border-radius: 1rem;
+}
+
+#box-1{
+  border-radius: 2rem;
+}
+
+#border-0{
+  border-radius: 1rem;
+  box-shadow: 6px 6px black;
+}
+
+#button-1{
+  box-shadow: 6px 6px black;
+  border-radius: 8px;
+}
+
+#button-1:hover{
+  box-shadow:0 0;
+  transform:translate(6px 6px);
+  transition: all 200ms ease;
+}
+
+#button-2{
+  box-shadow: 6px 6px rgba(0,0,0,0.15);
+  border-radius: 8px;
+}
+
+#button-2:hover{
+  box-shadow:0 0;
+  transform:translate(6px 6px);
+  transition: all 200ms ease;
+}
+
+.btn:focus,
+.btn:active:focus,
+.btn.active:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.btn {
+  border-radius: 8px;
+}
+
+.btn-google {
+  margin-top: 10px;
+}
+
+.sign{
+  padding-left: 0.5rem;
+}
+
+@media (max-width: 576px) {
+  .mb-3.d-flex {
+    flex-wrap: nowrap;
+  }
+  .mb-3.d-flex small {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 576px) {
+  #border-0 {
+    margin: 0;
+    border-radius: 0;
+    width: 100%;
+    border-radius: 1rem;
+  }
+}
+
+/* img{
+  border-radius: 1rem;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+p{
+  justify-content: center;
+  align-items: center;
+  display: flex;
+} */

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="login.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+ -->
+    <title>Login Page</title>
+  </head>
+  <body>
+    <div
+      class="container d-flex justify-content-center align-items-center min-vh-100"
+    >
+      <div
+        class="row border rounded-5 p-4 bg-white shadow box-area border-dark"
+        style="max-width: 850px"
+        id="border-0"
+      >
+        <!-- Left box -->
+        <div
+          id="box-1"
+          class=" col-12 col-md-6 rounded-4 d-flex justify-content-center align-items-center flex-column left-box"
+          style="background: #ffffff"
+        >
+          <div class="text-center">
+            <svg
+            class="bitcoin-icon"
+            id="btc"
+            viewBox="0 0 32 32"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <g fill="none" fill-rule="evenodd">
+              <circle cx="16" cy="16" r="16" fill="#F7931A" />
+              <path
+                fill="#FFF"
+                fill-rule="nonzero"
+                d="M23.189 14.02c.314-2.096-1.283-3.223-3.465-3.975l.708-2.84-1.728-.43-.69 2.765c-.454-.114-.92-.22-1.385-.326l.695-2.783L15.596 6l-.708 2.839c-.376-.086-.746-.17-1.104-.26l.002-.009-2.384-.595-.46 1.846s1.283.294 1.256.312c.7.175.826.638.805 1.006l-.806 3.235c.048.012.11.03.18.057l-.183-.045-1.13 4.532c-.086.212-.303.531-.793.41.018.025-1.256-.313-1.256-.313l-.858 1.978 2.25.561c.418.105.828.215 1.231.318l-.715 2.872 1.727.43.708-2.84c.472.127.93.245 1.378.357l-.706 2.828 1.728.43.715-2.866c2.948.558 5.164.333 6.097-2.333.752-2.146-.037-3.385-1.588-4.192 1.13-.26 1.98-1.003 2.207-2.538zm-3.95 5.538c-.533 2.147-4.148.986-5.32.695l.95-3.805c1.172.293 4.929.872 4.37 3.11zm.535-5.569c-.487 1.953-3.495.96-4.47.717l.86-3.45c.975.243 4.118.696 3.61 2.733z"
+              />
+            </g>
+          </svg>
+            <p class="h5 fw-bold" style="color: rgb(247, 147, 26)">
+              Go Trading
+            </p>
+            <small
+              class="text-muted text-center"
+              style="font-family: roboto; width: 17rem"
+              >The Most Popular Peer to Peer Lending in Asia</small
+            >
+          </div>
+        </div>
+
+        <!-- Right box -->
+        <div class="col-12 col-md-6 right-box d-flex align-items-center rounded-4">
+          <form class="w-100 p-4">
+            <h4 class="mb-4 text-center">Login</h4>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email address</label>
+              <input
+                type="email"
+                class="form-control border-dark"
+                id="email"
+                placeholder="Enter your email"
+              />
+            </div>
+            <div class="mb-3">
+              <label for="password" class="form-label">Password</label>
+              <input
+                type="password"
+                class="form-control border-dark"
+                id="password"
+                placeholder="Enter your password"
+              />
+            </div>
+           <div class="mb-3 d-flex justify-content-between align-items-center">
+            <div class="form-check m-0">
+              <input
+                type="checkbox"
+                class="form-check-input"
+                id="exampleCheck1"
+              />
+              <label class="form-check-label" for="exampleCheck1"
+                >Check me out
+              </label>
+              </div> 
+               <small>
+                <a href="#">Forgot Password?</a>
+              </small>
+            </div>
+            <div class="input-group mb-3" id="button-1">
+                    <button class="btn btn-lg btn-primary w-100 fs-6 border-dark"style="
+                background-color: rgb(247, 147, 26);
+                color: rgb(255, 255, 255);">Login</button>
+            </div>
+            <div class="input-group mb-3">
+                    <button class="btn btn-lg btn-light w-100 fs-6 border-dark" id="button-2"><svg width="30px" height="30px" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none"><path fill="#4285F4" d="M14.9 8.161c0-.476-.039-.954-.121-1.422h-6.64v2.695h3.802a3.24 3.24 0 01-1.407 2.127v1.75h2.269c1.332-1.22 2.097-3.02 2.097-5.15z"/><path fill="#34A853" d="M8.14 15c1.898 0 3.499-.62 4.665-1.69l-2.268-1.749c-.631.427-1.446.669-2.395.669-1.836 0-3.393-1.232-3.952-2.888H1.85v1.803A7.044 7.044 0 008.14 15z"/><path fill="#FBBC04" d="M4.187 9.342a4.17 4.17 0 010-2.68V4.859H1.849a6.97 6.97 0 000 6.286l2.338-1.803z"/><path fill="#EA4335" d="M8.14 3.77a3.837 3.837 0 012.7 1.05l2.01-1.999a6.786 6.786 0 00-4.71-1.82 7.042 7.042 0 00-6.29 3.858L4.186 6.66c.556-1.658 2.116-2.89 3.952-2.89z"/></svg><small class="sign">Sign In with Google</small></button>
+                </div>
+                <div class="row">
+                    <small>Don't have account? <a href="#">Sign Up</a></small>
+                </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
